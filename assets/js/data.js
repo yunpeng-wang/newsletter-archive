@@ -1,4 +1,9 @@
 const articleData = [
+  '<article class="Authers" data-id="20261202-043624"><h1>What really set Warren Buffett apart</h1><div><span>2026-12-02</span><span>John Authers</span></div><a href="./news/20261202-043624.html"></a></article>',
+  '<article class="Levine" data-id="20261201-192923"><h1>Money Stuff: All the Bonds Are for AI</h1><div><span>2026-12-01</span><span>Matt Levine</span></div><a href="./news/20261201-192923.html"></a></article>',
+  '<article class="Authers" data-id="20261201-040450"><h1>ChatGPT turns four with warning lights flashing</h1><div><span>2026-12-01</span><span>John Authers</span></div><a href="./news/20261201-040450.html"></a></article>',
+  '<article class="Levine" data-id="20261130-193014"><h1>Money Stuff: You Can Naked Short at Night</h1><div><span>2026-11-30</span><span>Matt Levine</span></div><a href="./news/20261130-193014.html"></a></article>',
+  '<article class="Authers" data-id="20261130-040022"><h1>What future lies beyond the Yellow BRIC Road?</h1><div><span>2026-11-30</span><span>John Authers</span></div><a href="./news/20261130-040022.html"></a></article>',
   '<article class="Authers" data-id="20261126-043455"><h1>Is this Thanksgiving or Groundhog Day in markets?</h1><div><span>2026-11-26</span><span>John Authers</span></div><a href="./news/20261126-043455.html"></a></article>',
   '<article class="Authers" data-id="20261125-040346"><h1>‘Huang put’ is the Fed’s Thanksgiving pardon</h1><div><span>2026-11-25</span><span>John Authers</span></div><a href="./news/20261125-040346.html"></a></article>',
   '<article class="Levine" data-id="20261124-191742"><h1>Money Stuff: Anthropic Drops</h1><div><span>2026-11-24</span><span>Matt Levine</span></div><a href="./news/20261124-191742.html"></a></article>',
